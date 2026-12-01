@@ -44,6 +44,8 @@ Todos os links ficam em `src/data/site.js`.
 
 ## Checklist do dia 5
 
+Os textos de compartilhamento trocam sozinhos ao esvaziar `presave`: antes do lançamento usam a mensagem de pré-save; depois, a mensagem de álbum disponível.
+
 - [ ] Em `src/data/site.js`, deixar `presave: ""` (vazio) para trocar o botão PRÉ-SAVE pelos ícones de streaming.
 - [ ] Trocar os `href` de `streaming` pelos links do álbum em cada plataforma.
 - [ ] Commit na `main`, esperar o deploy e conferir no site: ícones aparecem, cada um abre o álbum certo, e o botão do pop-up depois de enviar uma flor diz OUÇA O ÁLBUM.

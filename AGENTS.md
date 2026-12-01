@@ -59,6 +59,8 @@ Repositório PÚBLICO: nunca coloque segredos, dados pessoais ou arquivos intern
 
 ## Development
 
+Os textos de compartilhamento trocam sozinhos ao esvaziar `presave`: antes do lançamento usam a mensagem de pré-save; depois, a mensagem de álbum disponível.
+
 When starting the dev server, use background mode:
 
 ```

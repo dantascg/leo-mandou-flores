@@ -7,8 +7,12 @@ interface Props {
   description?: string;
 }
 
-const title = Astro.props.title ?? "LÉO MANDOU FLORES | Ouça agora";
-const description = Astro.props.description ?? "Léo Mandou Flores é um álbum para ouvir agora, enviar flores e compartilhar mensagens. Ouça no Spotify, Apple Music, YouTube e SoundCloud.";
+const defaultTitle = SITE.presave ? "LÉO MANDOU FLORES | Pré-save" : "LÉO MANDOU FLORES | Ouça agora";
+const defaultDescription = SITE.presave
+  ? "O álbum LÉO MANDOU FLORES chega dia 05.12. Faça o pré-save e envie uma flor para alguém especial."
+  : "O álbum LÉO MANDOU FLORES já está disponível. Ouça agora e envie uma flor para alguém especial.";
+const title = Astro.props.title ?? defaultTitle;
+const description = Astro.props.description ?? defaultDescription;
 const canonical = new URL(Astro.url.pathname, "https://leomandouflores.com").toString();
 const isPreview = Boolean(import.meta.env.VERCEL_ENV && import.meta.env.VERCEL_ENV !== "production");
 const artist = "Leon Andrade";
