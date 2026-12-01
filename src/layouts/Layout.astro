@@ -1,7 +1,6 @@
 ---
 import "../styles/global.css";
 import { SITE } from "../data/site.js";
-import Analytics from "@vercel/analytics/astro";
 
 interface Props {
   title?: string;
@@ -116,7 +115,6 @@ const graph = {
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content="https://leomandouflores.com/og-cover.jpg" />
-    <Analytics />
     <script type="application/ld+json" set:html={JSON.stringify(graph).replace(/</g, "\\u003c").replace(/>/g, "\\u003e").replace(/&/g, "\\u0026")}></script>
   </head>
   <body>
@@ -156,8 +154,10 @@ const graph = {
     </div>
 
     <script>
+      import { inject } from "@vercel/analytics";
       import { initPetalCursor } from "../scripts/petal-cursor";
       import { initReveals } from "../scripts/reveals";
+      inject();
       initPetalCursor();
       initReveals();
 
