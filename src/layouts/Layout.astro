@@ -1,6 +1,7 @@
 ---
 import "../styles/global.css";
 import { SITE } from "../data/site.js";
+import Analytics from "@vercel/analytics/astro";
 
 interface Props {
   title?: string;
@@ -115,6 +116,7 @@ const graph = {
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content="https://leomandouflores.com/og-cover.jpg" />
+    <Analytics />
     <script type="application/ld+json" set:html={JSON.stringify(graph).replace(/</g, "\\u003c").replace(/>/g, "\\u003e").replace(/&/g, "\\u0026")}></script>
   </head>
   <body>
@@ -146,6 +148,7 @@ const graph = {
       <div class="privacy-modal__panel" role="document">
         <button type="button" id="privacy-close" class="privacy-modal__close" aria-label="Fechar privacidade">×</button>
         <h2 id="privacy-title">Privacidade</h2>
+        <p>Usamos o Vercel Web Analytics de forma anônima e sem cookies.</p>
         <p>Este site não coleta dados pessoais. O nome e a mensagem do cartão ficam só no seu navegador e não são enviados a um servidor.</p>
         <p>O contador guarda apenas um número total. O IP é usado temporariamente só para limitar abuso.</p>
         <p>Usamos o Cloudflare Turnstile contra bots. Saiba mais na <a href="https://www.cloudflare.com/turnstile-privacy-policy/" target="_blank" rel="noopener">política de privacidade do Turnstile</a> e na <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">política de privacidade da Cloudflare</a>.</p>
