@@ -364,7 +364,6 @@ html[data-theme="escuro"] .bouquet__title,
 html[data-theme="escuro"] .bouquet__count #bouquet-count { color: var(--cream); }
 html[data-theme="escuro"] .hero__scroll-hint,
 html[data-theme="escuro"] .recipient-banner,
-html[data-theme="escuro"] .release-countdown { color: var(--cream); }
 html[data-theme="escuro"] .grain { opacity: .08; }
 html[data-theme="escuro"] .petal-trail { background: var(--cream); border-color: var(--cream); }
 
