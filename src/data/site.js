@@ -13,8 +13,8 @@ export const SITE = {
   },
   // Mantido para referência do lançamento; não é mais usado pela contagem regressiva.
   releaseDate: "2026-12-05T00:00:00-03:00",
-  instagramHandle: "@leomandouflores",
-  instagramUrl: "https://instagram.com/leomandouflores",
+  instagramHandle: "@leonandradej",
+  instagramUrl: "https://instagram.com/leonandradej",
 
   streaming: [
     { name: "Spotify", href: "https://open.spotify.com/album/2WBKedkDf3hukay8G30ORB", icon: "/streaming/spotify.png" },
