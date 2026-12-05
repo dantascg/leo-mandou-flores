@@ -7,8 +7,8 @@ export const SITE = {
   showStoryButton: false,
   // No lançamento, basta substituir os hrefs abaixo pelos links finais do álbum.
   album: {
-    spotify: "https://open.spotify.com/intl-pt/artist/0H1Vd2f6hQTru3k1nHl6O2",
-    appleMusic: "https://music.apple.com/us/song/i-remain-the-same/1729937841",
+    spotify: "https://open.spotify.com/album/2WBKedkDf3hukay8G30ORB",
+    appleMusic: "https://music.apple.com/br/album/l%C3%A9o-mandou-flores/6839724010",
     youtube: "https://www.youtube.com/@leonandradej/videos",
     soundcloud: "https://soundcloud.com/leonandradej/tracks",
   },
@@ -25,7 +25,7 @@ export const SITE = {
   // { name: "YouTube Music", href: "LINK", icon: "/streaming/youtube.png" },
   // { name: "SoundCloud", href: "LINK", icon: "/streaming/soundcloud.png" },
   streaming: [
-    { name: "Spotify", href: "https://open.spotify.com/intl-pt/artist/0H1Vd2f6hQTru3k1nHl6O2?si=Tk6IjQ61SOK2Mzvdiwjz0w", icon: "/streaming/spotify.png" },
-    { name: "Apple Music", href: "https://music.apple.com/us/song/i-remain-the-same/1729937841", icon: "/streaming/apple-music.png" },
+    { name: "Spotify", href: "https://open.spotify.com/album/2WBKedkDf3hukay8G30ORB", icon: "/streaming/spotify.png" },
+    { name: "Apple Music", href: "https://music.apple.com/br/album/l%C3%A9o-mandou-flores/6839724010", icon: "/streaming/apple-music.png" },
   ],
 };
