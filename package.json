@@ -13,16 +13,16 @@
     "csp:update": "astro build && node scripts/csp-inline-hashes.mjs --write"
   },
   "dependencies": {
-    "@astrojs/sitemap": "^3.7.6",
+    "@astrojs/sitemap": "^3.7.7",
     "@astrojs/vercel": "^11.0.20",
-    "@fontsource/barlow": "^5.3.0",
-    "@fontsource/barlow-condensed": "^5.3.0",
-    "@fontsource/kapakana": "^5.3.0",
-    "@upstash/ratelimit": "^2.2.0",
+    "@fontsource/barlow": "^5.3.1",
+    "@fontsource/barlow-condensed": "^5.3.1",
+    "@fontsource/kapakana": "^5.3.1",
+    "@upstash/ratelimit": "^2.2.4",
     "@upstash/redis": "^1.41.0",
     "@vercel/analytics": "^2.0.1",
-    "@vercel/functions": "^3.11.4",
-    "astro": "^7.3.8",
+    "@vercel/functions": "^3.12.2",
+    "astro": "^7.4.14",
     "html2canvas": "^1.4.1"
   },
   "overrides": {
